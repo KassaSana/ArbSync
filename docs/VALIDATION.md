@@ -589,9 +589,8 @@ its unaligned snapshots.
 
 A five-minute live smoke check on commit `0cb6408f96dafffcfbe9ee5267b89494152ab9d3`
 used a fresh SQLite database, the normal 27-book roster, and 10-second observer samples.
-The [report](../artifacts/benchmarks/soak/smoke_5m_2026-09-24_235212.md) records the
-full 300.0-second duration and configuration hash; its raw JSONL samples remain local
-beside the report. All 31 samples were ready, and every configured book was eligible
+The report, which was not committed, records the full 300.0-second duration and
+configuration hash. All 31 samples were ready, and every configured book was eligible
 in every sample. Gemini recorded 2,544 exact-id `match` verifications across all nine
 pairs and 138 `unaligned` snapshots, with no mismatch or verification stall. There were
 no adapter reconnects or sequence gaps, background failures, HTTP failures, WebSocket

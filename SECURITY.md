@@ -30,7 +30,7 @@ access, data exposure, or exploitable resource exhaustion privately.
 
 ArbSync consumes public market data without exchange credentials and does not place
 trades. Its theoretical opportunities are not execution or accounting guarantees.
-Follow the [hosted deployment guidance](README.md#hosted-deployment) for TLS, origin
+Follow the [hosted deployment guidance](docs/DEPLOYMENT.md) for TLS, origin
 restrictions, and proxy request/connection limits. Direct public Uvicorn exposure is
 not a supported deployment. Operators are responsible for updating their installation
 and protecting the host, proxy, configuration, logs, and SQLite files.

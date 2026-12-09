@@ -45,7 +45,7 @@ State which checks you ran and explain any that you could not run.
 
 ## Propose and review a change
 
-1. Search existing issues and the [backlog](todolist.md), then describe the problem and
+1. Search existing issues, then describe the problem and
    intended scope. Use the protocol-correctness template for feed or recovery defects.
 2. Create a branch in your fork and make a focused change. Include a regression test
    when behavior changes and update documentation when user-visible behavior changes.
@@ -56,7 +56,7 @@ State which checks you ran and explain any that you could not run.
 
 Read the [architecture](docs/ARCHITECTURE.md) before changing data flow and the
 [recovery decision](docs/RESYNC.md) before changing exchange recovery. Repository
-implementation constraints and ticket conventions live in [AGENTS.md](AGENTS.md).
+implementation constraints live in [AGENTS.md](AGENTS.md).
 Live exchange access is not required for routine tests. Clearly distinguish synthetic
 fixtures from captured traffic and short smoke tests from long-duration evidence.
 

@@ -22,5 +22,5 @@ are outside its current scope.
 
 ## Checks
 
-- [ ] I searched existing issues and todolist.md.
+- [ ] I searched existing issues.
 - [ ] I explained how this fits the detection-only scope.

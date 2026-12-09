@@ -6,10 +6,6 @@ L2 books, analyzes cross-venue opportunities (episodes, depth-walked pricing), p
 research data in SQLite, streams state to a React dashboard, and supports capture/replay
 of real exchange traffic for offline work.
 
-This file is the shared, tool-neutral instruction source: `CLAUDE.md` imports it, Codex
-and Cursor read it directly, and `.gemini/settings.json` points at it. Edit this file,
-not the shims, and do not pin model names or product-specific capabilities here.
-
 ## Layout
 
 ```text
@@ -76,40 +72,9 @@ than once should use a file under pytest's `tmp_path`, not `:memory:`.
 Update [`docs/VALIDATION.md`](docs/VALIDATION.md) only when verification evidence or
 the remaining validation gap materially changes.
 
-## Ticket workflow
-
-- For each ticket, review its dependencies and acceptance criteria, inspect the existing
-  implementation and worktree, and decide on a scoped approach before editing.
-- Add or update tests whenever behavior changes. Documentation- or metadata-only work
-  needs the relevant static, packaging, link, or content checks instead of artificial tests.
-- Passing tests are evidence, not proof. When behavior depends on an external protocol or a
-  documented invariant, verify boundary behavior against that specification rather than
-  trusting existing tests.
-- Run verification proportionate to the change and review the final diff before declaring
-  the ticket complete. Keep unrelated user changes out of the ticket commit.
-- When a ticket in [`todolist.md`](todolist.md) is complete, mark it `[x]` and move it
-  verbatim to [`docs/COMPLETED_TICKETS.md`](docs/COMPLETED_TICKETS.md) in the same commit,
-  so `todolist.md` lists only open work. If work is partial or blocked, leave it unchecked
-  and record the remaining gap.
-
-## Subagents
-
-- Delegate only when work can genuinely run in parallel, benefits from isolated context
-  (noisy test runs, large exploration), or needs an independent review of a finished diff.
-- Work directly for searches, sequential edits, and anything that depends on shared context.
-- One agent owns implementation. Do not split concurrent writers across detector,
-  persistence, and dashboard unless the changes are provably independent.
-
-## Collaboration
-
-- Explain important design decisions, invariants, unexpected findings, and tradeoffs in
-  plain language. When recommending a different approach, say so directly with the evidence.
-- Keep routine implementation narration concise. In the final handoff, summarize what
-  changed, verification performed, limitations, and important engineering lessons.
-
 ## Git
 
-- Create focused local commits with imperative messages when ticket work is complete and
+- Create focused local commits with imperative messages when work is complete and
   verified. Never push unless the owner explicitly requests it.
 - Use the repository owner's configured Git identity as author and committer. If it is
   unavailable or ambiguous, ask before committing. Never invent an identity or replace a
