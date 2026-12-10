@@ -8,10 +8,11 @@ from collections.abc import AsyncIterator, Iterable
 from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
-from typing import Any, Literal, TypedDict
+from typing import Any, Literal
 
 import aiosqlite
 import structlog
+from typing_extensions import TypedDict
 
 from arb.fillrates import (
     INELIGIBLE_REASONS,

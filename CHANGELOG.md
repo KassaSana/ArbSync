@@ -4,6 +4,7 @@
 
 ### Fixed
 
+- Start the API on Python 3.11, where pydantic rejects `typing.TypedDict`.
 - Record failed REST snapshot fetches with request provenance and replay their failure and
   reconnect timing. Older captures can infer a known failure from its disconnect reason;
   the previously truncated ARB-047 capture now replays from its first connection.
