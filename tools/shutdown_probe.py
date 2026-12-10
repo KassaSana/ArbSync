@@ -89,7 +89,7 @@ async def cycle(args: argparse.Namespace, index: int, output: Path) -> dict[str,
         cwd=ROOT,
         stdout=log,
         stderr=subprocess.STDOUT,
-        creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0,
+        creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
     )
     reader: asyncio.Task[None] | None = None
     ready_seconds = 0.0

@@ -259,7 +259,7 @@ async def scenario(
         cwd=ROOT,
         stdout=log,
         stderr=subprocess.STDOUT,
-        creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0,
+        creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
     )
     context = await browser.new_context(viewport={"width": 1440, "height": 1000})
     await context.add_init_script(f"({BROWSER_INIT})()")
